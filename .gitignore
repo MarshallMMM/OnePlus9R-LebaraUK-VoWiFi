@@ -1,0 +1,9 @@
+# Never commit raw baseband captures, backups, or vendor firmware binaries
+*.qmdl
+*.qdb
+*.mbn
+*.img
+efs_working/
+efs_stock_common/
+scratch/
+*.log
